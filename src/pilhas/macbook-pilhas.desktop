@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Usar Pilhas
+Comment=Liga e desliga as pilhas na Mesa
+Exec=macbook-pilhas --alternar
+Icon=view-group
+NoDisplay=true
+X-KDE-Shortcuts=Ctrl+Meta+0

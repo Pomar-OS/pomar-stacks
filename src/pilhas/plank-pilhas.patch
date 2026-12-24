@@ -1,0 +1,60 @@
+--- a/lib/Items/ApplicationDockItem.vala	2026-12-24 09:47:39.881494327 -0300
++++ b/lib/Items/ApplicationDockItem.vala	2026-12-24 09:47:39.883840664 -0300
+@@ -319,6 +319,15 @@
+ 		 */
+ 		protected override AnimationType on_clicked (PopupButton button, Gdk.ModifierType mod, uint32 event_time)
+ 		{
++			// Pilha (macbook-pilha): o clique abre o leque/grade, sem pular nem procurar janelas
++			if (is_pilha ()) {
++				if (button == PopupButton.LEFT || button == PopupButton.MIDDLE) {
++					launch ();
++					return AnimationType.DARKEN;
++				}
++				return AnimationType.NONE;
++			}
++			
+ 			if (!is_window ())
+ 				if (button == PopupButton.MIDDLE
+ 					|| (button == PopupButton.LEFT && (App == null || App.get_windows ().length () == 0
+@@ -462,6 +471,28 @@
+ 			return Launcher.has_suffix ("/" + FINDER_DESKTOP);
+ 		}
+ 		
++		// Pilhas da Dock (arquivos/pilhas do projeto): lançadores macbook-pilha-*.desktop. O menu do botão
++		// direito é o do macbook-pilha (Ordenar por, Exibir como, Visualizar conteúdo como).
++		public bool is_pilha ()
++		{
++			return Launcher != null && Launcher.has_suffix (".desktop")
++				&& Path.get_basename (Launcher).has_prefix ("macbook-pilha-");
++		}
++		
++		string? pasta_da_pilha ()
++		{
++			var caminho = caminho_do_lancador ();
++			if (caminho == null)
++				return null;
++			try {
++				var kf = new KeyFile ();
++				kf.load_from_file (caminho, KeyFileFlags.NONE);
++				return kf.get_string (KeyFileDesktop.GROUP, "X-Pomar-Pilha");
++			} catch (Error e) {
++				return null;
++			}
++		}
++		
+ 		static void separar (Gee.ArrayList<Gtk.MenuItem> items)
+ 		{
+ 			if (items.size > 0 && !(items.last () is Gtk.SeparatorMenuItem))
+@@ -698,6 +729,12 @@
+ 		public override Gee.ArrayList<Gtk.MenuItem> get_menu_items ()
+ 		{
+ 			var items = new Gee.ArrayList<Gtk.MenuItem> ();
++			if (is_pilha ()) {
++				var pasta = pasta_da_pilha ();
++				if (pasta != null)
++					executar ({ "macbook-pilha", "--menu", pasta });
++				return items;
++			}
+ 			var event_time = Gtk.get_current_event_time ();
+ 			var janelas = janelas_visiveis ();
+ 			var rodando = is_running () && (janelas.size > 0 || !is_window ());

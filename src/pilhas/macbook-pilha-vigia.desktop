@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Pilhas da Dock
+Comment=Mantém o ícone das pilhas da Dock atualizado
+Exec=macbook-pilha --vigiar
+NoDisplay=true
+X-KDE-autostart-phase=2
