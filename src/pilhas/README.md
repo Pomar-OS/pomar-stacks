@@ -19,7 +19,7 @@ ou Lista.
 
 ## Na Dock
 - Downloads entra à direita, antes da Lixeira. Clique: **Leque** (arco de ícones com os nomes, e "Abrir no
-  Finder/Celeiro" no alto), **Grade** (painel arredondado com rolagem; pastas abrem dentro dele, com ‹ para voltar)
+  Finder/Arquivos" no alto), **Grade** (painel arredondado com rolagem; pastas abrem dentro dele, com ‹ para voltar)
   ou **Lista** (menu com submenus nas pastas). **Automático**: Leque quando cabe, senão Grade.
 - Clique direito: Ordenar por (Nome, Data de Adição, Modificação, Criação, Tipo), Exibir como (Pasta, Pilha),
   Visualizar conteúdo como (Leque, Grade, Lista, Automático), Opções ▸ Remover do Dock / Mostrar no Finder,

@@ -13,7 +13,7 @@ Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jei
 - Clique direito na Mesa ▸ Usar Pilhas (ou ⌃⌘0); Agrupar Pilhas Por tipo, datas ou etiquetas
 - Clique abre a pilha no lugar; outro clique fecha; dois dedos sobre a pilha folheiam as miniaturas
 - Capturas de tela novas entram sozinhas na pilha "Capturas de Tela"
-- Downloads na Dock em Leque, Grade ou Lista, com Ordenar por, Exibir como Pasta ou Pilha e Mostrar no Celeiro
+- Downloads na Dock em Leque, Grade ou Lista, com Ordenar por, Exibir como Pasta ou Pilha e Mostrar nos Arquivos
 - Arraste um item da pilha para outro app, ou solte arquivos no ícone para movê-los para a pasta
 
 ## Atalhos

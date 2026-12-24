@@ -234,7 +234,7 @@ def faixa_data(ts, agora_=None):
 # ---------------------------------------------------------------- miniaturas (cache do freedesktop)
 
 def miniatura(c, mime):
-    """Uma imagem pronta para a pilha: a miniatura do cache (a que o Plasma e o Celeiro gravam) ou, para
+    """Uma imagem pronta para a pilha: a miniatura do cache (a que o Plasma e o app Arquivos gravam) ou, para
     imagens não muito grandes, o próprio arquivo. '' se não houver."""
     cache = os.environ.get('XDG_CACHE_HOME') or os.path.expanduser('~/.cache')
     for u in ('file://' + quote(c), 'file://' + quote(c, safe="/!$&'()*+,;=:@~")):

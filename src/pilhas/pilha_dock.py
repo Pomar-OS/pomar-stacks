@@ -586,8 +586,8 @@ def qt_main(argv):
             pos = geometria_leque(n, bx, by, self.PASSO)
             fm = QFontMetrics(fonte(13, QFont.Medium))
             self.rotulos = [it['nome'] for it in self.lista]
-            ab = texto_marca('Abrir {no:finder}', 'Abrir no Celeiro')
-            self.rotulos.append(f'Mais {self.mais} {texto_marca("{no:finder}", "no Celeiro")}' if self.mais else ab)
+            ab = texto_marca('Abrir {no:finder}', 'Abrir nos Arquivos')
+            self.rotulos.append(f'Mais {self.mais} {texto_marca("{no:finder}", "nos Arquivos")}' if self.mais else ab)
             larg = min(260, max(fm.horizontalAdvance(t) for t in self.rotulos) + 28)
             xs = [x for x, _, _ in pos]
             ys = [y for _, y, _ in pos]
@@ -741,7 +741,7 @@ def qt_main(argv):
 
         def ret_finder(self):
             fm = QFontMetrics(fonte(13, QFont.Medium))
-            t = texto_marca('Abrir {no:finder}', 'Abrir no Celeiro') + '  ›'
+            t = texto_marca('Abrir {no:finder}', 'Abrir nos Arquivos') + '  ›'
             w = fm.horizontalAdvance(t) + 28
             return QRectF(self.painel.width() - self.MARGEM - w, self.painel.height() - self.BASE + 13, w, 28), t
 
@@ -889,7 +889,7 @@ def qt_main(argv):
             a = m.addAction('Nenhum item')
             a.setEnabled(False)
         m.addSeparator()
-        a = m.addAction(texto_marca('Abrir {no:finder}', 'Abrir no Celeiro'))
+        a = m.addAction(texto_marca('Abrir {no:finder}', 'Abrir nos Arquivos'))
         a.triggered.connect(lambda: mostrar_no_finder(pasta))
         return m
 
@@ -946,7 +946,7 @@ def qt_main(argv):
         if Menu:
             o = m.submenu('Opções')
             o.item('Remover do Dock', lambda: remover(pasta))
-            o.item(texto_marca('Mostrar {no:finder}', 'Mostrar no Celeiro'),
+            o.item(texto_marca('Mostrar {no:finder}', 'Mostrar nos Arquivos'),
                    lambda: mostrar_no_finder(pasta, selecionar=True))
         else:
             add('Remover do Dock', lambda: remover(pasta))

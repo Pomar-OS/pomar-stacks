@@ -13,7 +13,7 @@ Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the M
 - Right-click the desktop ▸ Use Stacks (or ⌃⌘0); Group Stacks By kind, dates or tags
 - Click a stack to expand it in place, click again to collapse; scrub with two fingers to flip through thumbnails
 - New screenshots join the "Screenshots" stack automatically
-- Downloads in the Dock as a Fan, Grid or List, with Sort By, Display as Folder or Stack, and Show in Celeiro
+- Downloads in the Dock as a Fan, Grid or List, with Sort By, Display as Folder or Stack, and Show in Files
 - Drag an item from a stack into another app, or drop files on the icon to move them into the folder
 
 ## Shortcuts
