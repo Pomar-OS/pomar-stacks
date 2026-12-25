@@ -32,6 +32,6 @@ ou Lista.
 ## Arquivos
 - `pilhas.py` → `/usr/local/bin/macbook-pilhas`; `pilha_dock.py` → `/usr/local/bin/macbook-pilha`
 - `MacPilhas.qml`, `pilhas_plasma.py` → `/usr/local/share/pomar/qml-extras/`
-- `plank-pilhas.patch`: o patch do plank (sobre o `plank/menus-macos.patch`): clique sem pular e o menu do
+- `plank-pilhas.patch`: o patch da Dock (plank-reloaded, sobre o `plank/menus-macos.patch`): clique sem pular e o menu do
   `macbook-pilha` nos lançadores `macbook-pilha-*.desktop`.
 - `instalar.sh [usuário]` / `instalar.sh --remover [usuário]`; testes: `python3 teste_pilhas.py`.
